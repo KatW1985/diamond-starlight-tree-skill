@@ -1,0 +1,6 @@
+# 大体积站点资产不纳入版本库，克隆后用 scripts/fetch-assets.sh 取回
+index.html
+assets/scene-v36.js
+assets/music-v36.mp3
+
+.DS_Store
